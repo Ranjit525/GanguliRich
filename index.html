@@ -1,0 +1,628 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GanguliRich — Digital Growth & Membership Plans</title>
+  <!-- Load Inter font for clean typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#16a34a',
+              600: '#15803d',
+              700: '#166534',
+              900: '#052e16',
+            },
+            gold: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-emerald-500 selection:text-white overflow-x-hidden">
+
+  <!-- Top Demo Notice Banner -->
+  <div class="bg-amber-500/15 border-b border-amber-400/30 text-amber-200 text-xs sm:text-sm py-2.5 px-4 text-center">
+    <span class="font-semibold text-amber-300">Demo Mode:</span> Direct UPI payment flow (No Razorpay). Update <code class="bg-slate-900 px-1.5 py-0.5 rounded text-emerald-300">UPI_CONFIG</code> in the code to receive real UPI payments.
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-400 to-amber-400 flex items-center justify-center text-slate-950 font-extrabold text-lg shadow-lg shadow-emerald-500/20">
+          G
+        </div>
+        <span class="text-xl font-extrabold tracking-tight text-white">
+          Ganguli<span class="text-emerald-400">Rich</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#packages" class="hover:text-emerald-400 transition-colors">Packages</a>
+        <a href="#how-it-works" class="hover:text-emerald-400 transition-colors">How It Works</a>
+        <a href="#faq" class="hover:text-emerald-400 transition-colors">FAQ</a>
+      </nav>
+
+      <!-- Quick CTA -->
+      <a href="#packages" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition-all shadow-md shadow-emerald-500/20">
+        View Plans
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative pt-14 pb-16 sm:pt-20 sm:pb-24 px-4 sm:px-6 overflow-hidden">
+      <!-- Subtle Background Glow -->
+      <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[680px] h-[340px] bg-emerald-500/15 blur-3xl rounded-full"></div>
+
+      <div class="max-w-4xl mx-auto text-center relative z-10">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs sm:text-sm font-medium mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Instant Direct UPI App Checkout • 4 Clear Tiers
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          Accelerate Your Digital Journey with <span class="bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300 bg-clip-text text-transparent">GanguliRich</span>
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+          Choose from four structured membership packages starting at <strong class="text-white">₹199</strong> up to <strong class="text-white">₹29,000</strong>. Tap Buy Now to jump straight into your preferred UPI payment app with pre-filled amount details.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+          <a href="#packages" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base transition-all shadow-lg shadow-emerald-500/25">
+            Explore 4 Packages
+          </a>
+          <a href="#how-it-works" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 font-semibold text-base transition-all">
+            See Payment Flow
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="mt-12 pt-8 border-t border-slate-800/80 grid grid-cols-2 sm:grid-cols-4 gap-4 text-left sm:text-center">
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/70">
+            <div class="text-emerald-400 font-bold text-sm">Direct UPI Intent</div>
+            <div class="text-xs text-slate-400 mt-0.5">GPay, PhonePe, Paytm, BHIM</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/70">
+            <div class="text-emerald-400 font-bold text-sm">Zero Gateway Fee</div>
+            <div class="text-xs text-slate-400 mt-0.5">No third-party middleman</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/70">
+            <div class="text-emerald-400 font-bold text-sm">₹199 – ₹29,000</div>
+            <div class="text-xs text-slate-400 mt-0.5">Transparent 4-tier pricing</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-800/70">
+            <div class="text-emerald-400 font-bold text-sm">Mobile Ready</div>
+            <div class="text-xs text-slate-400 mt-0.5">Works on Android &amp; iOS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Packages Grid Section -->
+    <section id="packages" class="py-16 sm:py-20 px-4 sm:px-6 bg-slate-900/40 border-y border-slate-800/70">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-emerald-400 font-semibold text-xs uppercase tracking-widest">Membership Packages</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-white">Pick Your GanguliRich Tier</h2>
+          <p class="mt-3 text-slate-400 text-sm sm:text-base">
+            Four packages from ₹199 to ₹29,000. Clicking <strong class="text-slate-200">Buy Now</strong> launches the direct UPI payment app selector &amp; intent trigger.
+          </p>
+        </div>
+
+        <!-- Strictly 4 Packages Container (Populated cleanly via JS) -->
+        <div id="packages-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-16 sm:py-20 px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-amber-400 font-semibold text-xs uppercase tracking-widest">Direct UPI Flow</span>
+          <h2 class="mt-2 text-2xl sm:text-4xl font-extrabold text-white">How Direct Payment Works</h2>
+          <p class="mt-3 text-slate-400 text-sm sm:text-base">
+            Designed for fast mobile UPI app redirection without Razorpay checkout popups.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 font-bold flex items-center justify-center mb-4">1</div>
+            <h3 class="text-lg font-bold text-white">Select Any of 4 Plans</h3>
+            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+              Choose between Starter (₹199), Growth (₹1,999), Pro (₹9,999), or Elite (₹29,000) and tap Buy Now.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 font-bold flex items-center justify-center mb-4">2</div>
+            <h3 class="text-lg font-bold text-white">Open UPI App Directly</h3>
+            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+              Triggers a standard <code class="text-emerald-300">upi://pay</code> intent link or lets you pick GPay, PhonePe, Paytm, or BHIM with the exact package amount.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 font-bold flex items-center justify-center mb-4">3</div>
+            <h3 class="text-lg font-bold text-white">Approve &amp; Confirm</h3>
+            <p class="mt-2 text-sm text-slate-400 leading-relaxed">
+              Enter your UPI PIN inside your payment app to complete the transfer directly to the configured UPI ID.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 sm:py-20 px-4 sm:px-6 bg-slate-900/40 border-t border-slate-800/70">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <span class="text-emerald-400 font-semibold text-xs uppercase tracking-widest">Quick Answers</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-white">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="space-y-4">
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <h3 class="font-bold text-white text-base">Does this website use Razorpay?</h3>
+            <p class="mt-1.5 text-sm text-slate-400">
+              No. Razorpay is completely excluded. It uses direct UPI payment links (<code class="text-emerald-300">upi://pay</code>) and app launch options.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <h3 class="font-bold text-white text-base">How do I change the UPI ID to my own?</h3>
+            <p class="mt-1.5 text-sm text-slate-400">
+              Open the script section in this single HTML file and edit <code class="text-emerald-300">UPI_CONFIG.upiId</code> (for example, <code class="text-emerald-300">yourname@okaxis</code> or <code class="text-emerald-300">yourname@ybl</code>).
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-900 border border-slate-800">
+            <h3 class="font-bold text-white text-base">What happens if I click Buy Now on a desktop browser?</h3>
+            <p class="mt-1.5 text-sm text-slate-400">
+              Desktop browsers often do not register <code class="text-emerald-300">upi://</code> handlers, so the modal shows a copyable UPI ID, a generated QR preview image, and direct UPI intent buttons for mobile testing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-10 px-4 sm:px-6 border-t border-slate-800 bg-slate-950 text-center text-sm text-slate-400">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="font-semibold text-slate-200">
+        Ganguli<span class="text-emerald-400">Rich</span> — Demo Template
+      </div>
+      <div>Packages: ₹199 • ₹1,999 • ₹9,999 • ₹29,000</div>
+      <div>Direct UPI Intent Checkout</div>
+    </div>
+  </footer>
+
+  <!-- Direct UPI Payment App Modal -->
+  <div id="upi-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="w-full max-w-md rounded-2xl bg-slate-900 border border-slate-700 shadow-2xl overflow-hidden">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-slate-800/70 border-b border-slate-700 flex items-center justify-between">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Direct UPI Payment</span>
+          <h3 id="modal-title" class="text-lg font-bold text-white">Complete Your Payment</h3>
+        </div>
+        <button id="close-modal-btn" type="button" aria-label="Close payment modal" class="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-700/60 transition-colors">
+          ✕
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 space-y-5">
+        <!-- Selected Package Summary -->
+        <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-between">
+          <div>
+            <div id="modal-pkg-name" class="font-bold text-white text-base">Starter Plan</div>
+            <div id="modal-pkg-tag" class="text-xs text-slate-400 mt-0.5">GanguliRich Membership</div>
+          </div>
+          <div id="modal-pkg-amount" class="text-2xl font-extrabold text-emerald-400">₹199</div>
+        </div>
+
+        <!-- Primary Direct Redirect Button -->
+        <a id="direct-upi-link" href="#" class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-center text-sm sm:text-base flex items-center justify-center gap-2 transition-all shadow-lg shadow-emerald-500/20">
+          <span>Open UPI Payment App Now</span>
+          <span>↗</span>
+        </a>
+
+        <!-- Specific Payment App Selector Buttons -->
+        <div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2.5">Or Launch Specific App</div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <button type="button" data-app="gpay" class="upi-app-btn p-3 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 hover:border-emerald-400/60 text-left transition-all flex items-center justify-between">
+              <span class="font-semibold text-sm text-white">Google Pay</span>
+              <span class="text-xs text-emerald-400 font-medium">GPay ↗</span>
+            </button>
+
+            <button type="button" data-app="phonepe" class="upi-app-btn p-3 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 hover:border-purple-400/60 text-left transition-all flex items-center justify-between">
+              <span class="font-semibold text-sm text-white">PhonePe</span>
+              <span class="text-xs text-purple-300 font-medium">Open ↗</span>
+            </button>
+
+            <button type="button" data-app="paytm" class="upi-app-btn p-3 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 hover:border-sky-400/60 text-left transition-all flex items-center justify-between">
+              <span class="font-semibold text-sm text-white">Paytm</span>
+              <span class="text-xs text-sky-300 font-medium">Open ↗</span>
+            </button>
+
+            <button type="button" data-app="bhim" class="upi-app-btn p-3 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 hover:border-amber-400/60 text-left transition-all flex items-center justify-between">
+              <span class="font-semibold text-sm text-white">BHIM UPI</span>
+              <span class="text-xs text-amber-300 font-medium">Open ↗</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Copyable UPI ID Box -->
+        <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <div class="text-[11px] text-slate-400 uppercase tracking-wider">Payee UPI ID</div>
+              <div id="modal-upi-id" class="font-mono text-sm text-emerald-300 font-semibold mt-0.5">gangulirich@upi</div>
+            </div>
+            <button id="copy-upi-btn" type="button" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white border border-slate-700 transition-colors">
+              Copy ID
+            </button>
+          </div>
+          <div id="copy-feedback" class="hidden mt-2 text-xs text-emerald-400 font-medium">
+            UPI ID copied to clipboard!
+          </div>
+        </div>
+
+        <!-- QR Code Preview for Testing / Scan -->
+        <div class="flex items-center gap-4 p-3 rounded-xl bg-slate-800/40 border border-slate-800">
+          <img
+            id="modal-qr-img"
+            src="https://placehold.co/96x96/0f172a/34d399?text=UPI+QR"
+            alt="UPI Payment QR Code"
+            class="w-20 h-20 rounded-lg bg-white p-1 shrink-0 object-contain"
+          />
+          <div class="text-xs text-slate-300 leading-relaxed">
+            <div class="font-semibold text-white mb-0.5">Scan or Tap to Pay</div>
+            On mobile, tapping an app button attempts to open your UPI app directly. On desktop, scan the QR or copy the UPI ID.
+          </div>
+        </div>
+
+        <!-- Status / Redirect Notification -->
+        <div id="redirect-status" class="hidden p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-xs text-emerald-200"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * =========================================================================
+     * EDITABLE UPI CONFIGURATION
+     * Replace `upiId` and `payeeName` below with your real UPI details.
+     * =========================================================================
+     */
+    const UPI_CONFIG = {
+      upiId: "gangulirich@upi",     // <-- Change to your UPI ID (e.g., name@okicici, name@ybl)
+      payeeName: "GanguliRich",     // <-- Payee display name shown in UPI apps
+      currency: "INR"
+    };
+
+    /**
+     * Strictly 4 packages ranging from ₹199 to ₹29,000.
+     */
+    const PACKAGES = [
+      {
+        id: "starter-199",
+        name: "Starter",
+        price: 199,
+        badge: "Entry Tier",
+        tagline: "Ideal for getting started with core basics",
+        popular: false,
+        features: [
+          "Starter digital resource kit",
+          "Community broadcast access",
+          "Direct UPI instant activation",
+          "Standard email support"
+        ]
+      },
+      {
+        id: "growth-1999",
+        name: "Growth",
+        price: 1999,
+        badge: "Most Popular",
+        tagline: "Built for consistent weekly momentum",
+        popular: true,
+        features: [
+          "Everything in Starter Plan",
+          "Structured growth playbooks",
+          "Weekly live group sessions",
+          "Priority member support"
+        ]
+      },
+      {
+        id: "pro-9999",
+        name: "Pro",
+        price: 9999,
+        badge: "Accelerator",
+        tagline: "Advanced frameworks & hands-on templates",
+        popular: false,
+        features: [
+          "Everything in Growth Plan",
+          "Advanced campaign & funnel templates",
+          "Bi-weekly strategy reviews",
+          "Private inner-circle access"
+        ]
+      },
+      {
+        id: "elite-29000",
+        name: "Elite",
+        price: 29000,
+        badge: "VIP Full Access",
+        tagline: "Complete high-tier mentorship & full suite",
+        popular: false,
+        features: [
+          "Everything in Pro Plan",
+          "1-on-1 roadmap onboarding session",
+          "Done-with-you audit & checklists",
+          "Direct priority concierge support"
+        ]
+      }
+    ];
+
+    // State for currently selected package
+    let activePackage = PACKAGES[0];
+
+    // DOM References
+    const packagesGrid = document.getElementById("packages-grid");
+    const modal = document.getElementById("upi-modal");
+    const closeModalBtn = document.getElementById("close-modal-btn");
+    const modalPkgName = document.getElementById("modal-pkg-name");
+    const modalPkgTag = document.getElementById("modal-pkg-tag");
+    const modalPkgAmount = document.getElementById("modal-pkg-amount");
+    const modalUpiId = document.getElementById("modal-upi-id");
+    const modalQrImg = document.getElementById("modal-qr-img");
+    const directUpiLink = document.getElementById("direct-upi-link");
+    const copyUpiBtn = document.getElementById("copy-upi-btn");
+    const copyFeedback = document.getElementById("copy-feedback");
+    const redirectStatus = document.getElementById("redirect-status");
+    const appButtons = document.querySelectorAll(".upi-app-btn");
+
+    /**
+     * Format number as Indian Rupees (e.g., 29000 -> ₹29,000)
+     */
+    function formatINR(amount) {
+      return "₹" + Number(amount).toLocaleString("en-IN");
+    }
+
+    /**
+     * Build standard UPI payment intent URL for a given package.
+     * Note: Standard UPI intent scheme is `upi://pay?...`
+     */
+    function buildUpiIntentUrl(pkg) {
+      const params = new URLSearchParams({
+        pa: UPI_CONFIG.upiId,
+        pn: UPI_CONFIG.payeeName,
+        am: String(pkg.price),
+        cu: UPI_CONFIG.currency,
+        tn: `GanguliRich - ${pkg.name} (${formatINR(pkg.price)})`
+      });
+      return `upi://pay?${params.toString()}`;
+    }
+
+    /**
+     * Generate a QR code image URL encoding the UPI intent string,
+     * with a reliable fallback placeholder image.
+     */
+    function getQrImageUrl(upiUrl) {
+      const encodedData = encodeURIComponent(upiUrl);
+      return `https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=${encodedData}`;
+    }
+
+    /**
+     * Render the 4 package cards into #packages-grid
+     */
+    function renderPackages() {
+      try {
+        if (!packagesGrid) return;
+        packagesGrid.innerHTML = "";
+
+        PACKAGES.forEach((pkg) => {
+          const card = document.createElement("article");
+          card.className = pkg.popular
+            ? "relative rounded-2xl bg-gradient-to-b from-slate-800/90 to-slate-900 border-2 border-emerald-400 p-6 flex flex-col justify-between shadow-xl shadow-emerald-500/10"
+            : "relative rounded-2xl bg-slate-900 border border-slate-800 hover:border-slate-700 p-6 flex flex-col justify-between transition-all";
+
+          const badgeHtml = pkg.popular
+            ? `<span class="inline-block px-3 py-1 rounded-full bg-emerald-500 text-slate-950 text-xs font-extrabold uppercase tracking-wide mb-3">${pkg.badge}</span>`
+            : `<span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold mb-3">${pkg.badge}</span>`;
+
+          const featuresHtml = pkg.features
+            .map(
+              (feat) => `
+              <li class="flex items-start gap-2.5 text-sm text-slate-300">
+                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+                <span>${feat}</span>
+              </li>`
+            )
+            .join("");
+
+          const btnClass = pkg.popular
+            ? "w-full mt-6 py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm transition-all shadow-md shadow-emerald-500/20 cursor-pointer"
+            : "w-full mt-6 py-3 px-4 rounded-xl bg-slate-800 hover:bg-emerald-500 text-white hover:text-slate-950 font-bold text-sm border border-slate-700 hover:border-emerald-400 transition-all cursor-pointer";
+
+          card.innerHTML = `
+            <div>
+              ${badgeHtml}
+              <h3 class="text-xl font-extrabold text-white">${pkg.name}</h3>
+              <p class="text-xs text-slate-400 mt-1 min-h-[2.25rem]">${pkg.tagline}</p>
+              <div class="mt-4 pb-5 border-b border-slate-800 flex items-baseline gap-1.5">
+                <span class="text-3xl sm:text-4xl font-extrabold text-white">${formatINR(pkg.price)}</span>
+                <span class="text-xs text-slate-400">one-time</span>
+              </div>
+              <ul class="mt-5 space-y-2.5">
+                ${featuresHtml}
+              </ul>
+            </div>
+            <button type="button" data-pkg-id="${pkg.id}" class="buy-now-btn ${btnClass}">
+              Buy Now • ${formatINR(pkg.price)}
+            </button>
+          `;
+
+          packagesGrid.appendChild(card);
+        });
+
+        // Attach click listeners to all Buy Now buttons
+        document.querySelectorAll(".buy-now-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const selectedId = btn.getAttribute("data-pkg-id");
+            const found = PACKAGES.find((p) => p.id === selectedId);
+            if (found) {
+              openPaymentModal(found);
+            }
+          });
+        });
+      } catch (err) {
+        console.error("Error rendering packages:", err);
+      }
+    }
+
+    /**
+     * Open the Direct UPI Payment Modal for a selected package
+     */
+    function openPaymentModal(pkg) {
+      activePackage = pkg;
+      const upiUrl = buildUpiIntentUrl(pkg);
+
+      modalPkgName.textContent = `${pkg.name} Package`;
+      modalPkgTag.textContent = `Payable to ${UPI_CONFIG.payeeName}`;
+      modalPkgAmount.textContent = formatINR(pkg.price);
+      modalUpiId.textContent = UPI_CONFIG.upiId;
+      directUpiLink.href = upiUrl;
+
+      // Reset UI feedback states
+      copyFeedback.classList.add("hidden");
+      redirectStatus.classList.add("hidden");
+      redirectStatus.textContent = "";
+
+      // Update QR preview with fallback
+      const fallbackQr = `https://placehold.co/160x160/0f172a/34d399?text=${encodeURIComponent(formatINR(pkg.price))}`;
+      modalQrImg.onerror = () => {
+        modalQrImg.onerror = null;
+        modalQrImg.src = fallbackQr;
+      };
+      modalQrImg.src = getQrImageUrl(upiUrl);
+
+      // Show modal
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    /**
+     * Close the payment modal
+     */
+    function closePaymentModal() {
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    /**
+     * Attempt to redirect directly to a chosen UPI payment app
+     */
+    function launchPaymentApp(appKey) {
+      try {
+        if (!activePackage) return;
+        const baseUpiUrl = buildUpiIntentUrl(activePackage);
+
+        const appLabels = {
+          gpay: "Google Pay",
+          phonepe: "PhonePe",
+          paytm: "Paytm",
+          bhim: "BHIM UPI"
+        };
+
+        const label = appLabels[appKey] || "UPI App";
+        redirectStatus.classList.remove("hidden");
+        redirectStatus.textContent = `Attempting to open ${label} for ${formatINR(activePackage.price)} (${UPI_CONFIG.upiId})... If nothing opens on desktop, use the QR code or copy the UPI ID above.`;
+
+        // Trigger UPI intent redirect
+        window.location.href = baseUpiUrl;
+      } catch (err) {
+        console.error("Failed to trigger UPI redirect:", err);
+        redirectStatus.classList.remove("hidden");
+        redirectStatus.textContent = `Could not auto-launch app in this browser. Please copy UPI ID: ${UPI_CONFIG.upiId}`;
+      }
+    }
+
+    /**
+     * Copy UPI ID using document.execCommand('copy') for iframe compatibility
+     */
+    function copyUpiIdToClipboard() {
+      try {
+        const tempInput = document.createElement("input");
+        tempInput.value = UPI_CONFIG.upiId;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        tempInput.setSelectionRange(0, 99999);
+        document.execCommand("copy");
+        document.body.removeChild(tempInput);
+
+        copyFeedback.textContent = `Copied "${UPI_CONFIG.upiId}" to clipboard!`;
+        copyFeedback.classList.remove("hidden");
+      } catch (err) {
+        console.error("Copy failed:", err);
+        copyFeedback.textContent = `Please copy manually: ${UPI_CONFIG.upiId}`;
+        copyFeedback.classList.remove("hidden");
+      }
+    }
+
+    // Event Listeners
+    closeModalBtn.addEventListener("click", closePaymentModal);
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        closePaymentModal();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !modal.classList.contains("hidden")) {
+        closePaymentModal();
+      }
+    });
+
+    copyUpiBtn.addEventListener("click", copyUpiIdToClipboard);
+
+    appButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const appKey = btn.getAttribute("data-app");
+        launchPaymentApp(appKey);
+      });
+    });
+
+    // Initialize packages on page load
+    renderPackages();
+  </script>
+</body>
+</html>
